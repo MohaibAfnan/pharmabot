@@ -1,0 +1,11 @@
+# Sensitive config & database credentials
+.env
+
+# User uploads & local machine learning models
+uploads/
+*.h5
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
